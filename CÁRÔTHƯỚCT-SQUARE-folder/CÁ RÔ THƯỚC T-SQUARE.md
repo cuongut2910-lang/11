@@ -1,0 +1,11 @@
+#### 1. `01_Ca_Ro_Thuoc_TSquare` (X = -12)
+- **Tạo hình:** Cá rô dáng thuôn tròn, phần lưng gắn một lưỡi thước thẳng T-Square dựng đứng như vây lưng (có thể tạo các vạch chia nhỏ nổi nhẹ). Cặp vây ngực dạng cánh máy bay chữ T vươn ngang rộng hai bên. Vây đuôi mảng phẳng xòe hình chữ V bo tròn.
+- **Màu sắc:**
+  - Thân cá: Vàng tươi (`#F5C72E`)
+  - Bụng cá kéo dài từ cằm: Trắng kem (`#F5F5EE`)
+  - Đầu cá: Xanh navy (`#1E325C`)
+  - Mảng má bên hông đầu: Xanh ngọc (`#1FA3D1`)
+  - Mắt cá: Tròn phẳng, lòng đỏ thuần (`#D93838`), vòng mắt trắng (`#FFFFFF`)
+  - Lưỡi thước trên lưng: Trắng ngà (`#EAE6DC`)
+  - Cánh T bơi: Xanh cyan (`#1FA3D1`), viền đầu cánh và viền thước màu vàng nhạt (`#E6C25A`)
+  - Vây đuôi: Xanh ngọc (`#1FA3D1`)
